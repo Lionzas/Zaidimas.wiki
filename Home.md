@@ -12,7 +12,6 @@ Nariai:
 Užduoties tikslas sukurti pilną 2D žaidimą, kuriame žaidėjas turi tikslą išgelbėti pasaulį.
 
 # Testavimas
-![image](https://github.com/user-attachments/assets/0e63bb96-cbfb-474b-adcd-f294bf3e9d31)
 
 # Naudotojo dokumentacija
 Pasileidus žaidimo vykdomąjį failą bus matomas pagrindinis meniu. Jame matomi trys mygtukai: Play, Options ir Quit. Mygtukas Play paleis patį žaidimą, Options atidarys nustatymų langą, kuriame bus galima keisti garsą. Quit uždarys žaidimą.
