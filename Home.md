@@ -60,12 +60,10 @@ Kautis su priešais galima naudoti ir peilį, ir ietį.
 Pasinaudojus pataisyta laiko mašina bus pereinama į praeities lygį. Praeities veikėjo valdymas, sąveikavimo su daiktais valdymas, ir inventoriaus langelių pasirinkimas nesiskiria nuo ateities lygių.
 ![past](https://github.com/user-attachments/assets/a8b1b4cf-5ed2-4980-804b-f6169a7dc7c9)
 
-## Priešai ir ginklai
+### Priešai ir ginklai
 Praeityje, taip pat kaip ir ateityje, galima naudotis peiliu ir ietimi.
 ![weapons](https://github.com/user-attachments/assets/2f91218e-4bfb-480c-85b7-96eef5a9c33e)
 
 Praeityje yra tik vienas priešo tipas - vilkas.
 
 ![wolf](https://github.com/user-attachments/assets/8a8db750-878b-4ea8-b1dc-4ab4f4df489e)
-
-
