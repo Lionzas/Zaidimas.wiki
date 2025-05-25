@@ -1,12 +1,13 @@
 # Naudotojo dokumentacija
 Pasileidus žaidimo vykdomąjį failą bus matomas pagrindinis meniu. Jame matomi trys mygtukai: Play, Options ir Quit. Mygtukas Play paleis patį žaidimą, Options atidarys nustatymų langą, kuriame bus galima keisti garsą. Quit uždarys žaidimą.
-
 ![Screenshot 2025-05-25 100134](https://github.com/user-attachments/assets/48924398-df1d-42c5-9c38-0d6e3ca34673)
+
 
 ## Ateitis
 Paleistas žaidimas prasidės ateities lygyje, kur matosi prie bazės esantis ateities veikėjas. Veikėją žaidėjas gali valdyti su WASD klavišais. Su durimis ir daiktais saveikaujama spaudžiant F klavišą. Žaidėjas taip pat turi gyvybių rodiklį ir inventorių, matomą po gyvybėmis. Per inventoriaus langelius galima eiti klavišais 1-9. Žaidėjo pasirinktas langelis bus pageltonavęs. Jei pasirinktame langelyje yra ginklas, juo galima pulti spaudžiant E klavišą.
 
 ![Screenshot 2025-05-25 102534](https://github.com/user-attachments/assets/eab88b5c-ff3c-40d6-a0b1-da2468e0b5d4)
+
 
 ### Bazė
 Bazės viduje yra ginklai (peilis ir ietis), būdas pasigydyti ir laiko mašina, kurią reikia pataisyti.
@@ -17,6 +18,7 @@ Bazės viduje yra ginklai (peilis ir ietis), būdas pasigydyti ir laiko mašina,
 ![pickupknife](https://github.com/user-attachments/assets/e9268dc7-96ce-427e-b061-d0d845964c8e)
 
 ![pickupspear](https://github.com/user-attachments/assets/36886436-32ca-4467-9682-79942188604b)
+
 
 ### Laiko mašinos pataisymas
 Pataisyti laiko mašinai reikia trijų daiktų: degalų kanistras, vamzdžio ir krumpliaračio
@@ -38,4 +40,8 @@ Pataisius laiko mašiną, ja bus galima pasinaudoti pereiti į praeities lygį.
 ![fixed machine](https://github.com/user-attachments/assets/347507c7-dde3-4b00-a686-266a86df7a5a)
 
  
-### Kai kurios durys lygyje bus užrakintos. Joms atrakinti reikės rakto arba spynų atrakiklio. Tam tikras duris atrakinti galima tik su konkrečiu daiktu.
+### Durys
+Kai kurios durys lygyje bus užrakintos. Joms atrakinti reikės rakto arba spynų atrakiklio. Tam tikras duris atrakinti galima tik su konkrečiu daiktu.
+![key](https://github.com/user-attachments/assets/d56d107c-bf83-4003-8b58-fe92cc6fa763)
+![lockpick](https://github.com/user-attachments/assets/b180c85f-41a8-479d-82f5-d77434266554)
+![wrongitem](https://github.com/user-attachments/assets/c1839a0d-9809-4c34-af6f-511ea919027d)
