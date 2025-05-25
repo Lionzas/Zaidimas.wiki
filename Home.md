@@ -1,1 +1,0 @@
-#Naudotojo dokumentacija
