@@ -67,3 +67,9 @@ Praeityje, taip pat kaip ir ateityje, galima naudotis peiliu ir ietimi.
 Praeityje yra tik vienas priešo tipas - vilkas.
 
 ![wolf](https://github.com/user-attachments/assets/8a8db750-878b-4ea8-b1dc-4ab4f4df489e)
+
+
+### Žaidimo užbaigimas
+Kad užbaigtų žaidimą, žaidėjas tu paimti anti-apokalipsės prietaisą ir padėti jį nurodytoje vietoje
+![pickupdevice](https://github.com/user-attachments/assets/b4b6eb91-9481-4ba0-9dbc-58218a4f215f)
+![place device](https://github.com/user-attachments/assets/06524156-f59b-48e7-9828-df597b9ac40c)
