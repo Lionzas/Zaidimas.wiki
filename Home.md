@@ -7,6 +7,14 @@ Paleistas žaidimas prasidės ateities lygyje, kur matosi prie bazės esantis at
 
 ![Screenshot 2025-05-25 102534](https://github.com/user-attachments/assets/eab88b5c-ff3c-40d6-a0b1-da2468e0b5d4)
 
-Ginklai (peilis ir ietis), būdas pasigydyti ir laiko mašina, kurią reikia pataisyti yra bazėje. Į ją įeinama per liuką:
 
-![Screenshot 2025-05-25 103650](https://github.com/user-attachments/assets/75cdd519-1665-4d32-a870-1841b773844b)
+Bazės viduje yra ginklai (peilis ir ietis), būdas pasigydyti ir laiko mašina, kurią reikia pataisyti yra bazėje.
+![Screenshot 2025-05-25 103947](https://github.com/user-attachments/assets/f7715d3a-bf8c-4c2b-8b2c-429ebc313fba)
+
+![Screenshot 2025-05-25 104039](https://github.com/user-attachments/assets/7d87e2fc-ddde-478e-b118-6abc46152089)
+
+![pickupknife](https://github.com/user-attachments/assets/e9268dc7-96ce-427e-b061-d0d845964c8e)
+
+![pickupspear](https://github.com/user-attachments/assets/36886436-32ca-4467-9682-79942188604b)
+
+
