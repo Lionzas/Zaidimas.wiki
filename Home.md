@@ -66,4 +66,6 @@ Praeityje, taip pat kaip ir ateityje, galima naudotis peiliu ir ietimi.
 
 Praeityje yra tik vienas priešo tipas - vilkas.
 
+![wolf](https://github.com/user-attachments/assets/8a8db750-878b-4ea8-b1dc-4ab4f4df489e)
+
 
