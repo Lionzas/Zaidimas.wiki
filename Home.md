@@ -49,6 +49,7 @@ Kai kurios durys lygyje bus užrakintos. Joms atrakinti reikės rakto arba spyn�
 
 ### Priešai
 Ateities lygyje yra dviejų tipų priešai: šunys ir robotai.
+
 ![dog](https://github.com/user-attachments/assets/7ec234f8-46e8-4f2e-af2a-c5dff1fbbbda)
 ![robot](https://github.com/user-attachments/assets/56f70895-be33-4c45-a169-2ba216a1a930)
 
