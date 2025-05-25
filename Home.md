@@ -1,7 +1,6 @@
-Žaidimas NoReturn
+## Žaidimas NoReturn
 
-Komanda: DasAnanas
-
+# Komanda DasAnanas
 Nariai: Rokas Šimkūnas, Ieva Gaspariūnaitė, Liutauras Jasevičius, Dainius Petraitis
 # Techninė užduotis
 
