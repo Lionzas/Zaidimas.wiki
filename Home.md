@@ -54,3 +54,8 @@ Ateities lygyje yra dviejų tipų priešai: šunys ir robotai.
 ![robot](https://github.com/user-attachments/assets/56f70895-be33-4c45-a169-2ba216a1a930)
 
 Kautis su priešais galima naudoti ir peilį, ir ietį. 
+
+
+## Praeitis
+Pasinaudojus pataisyta laiko mašina bus pereinama į praeities lygį. Praeities veikėjo valdymas, sąveikavimo su daiktais valdymas, ir inventoriaus langelių pasirinkimas nesiskiria nuo ateities lygių.
+![past](https://github.com/user-attachments/assets/a8b1b4cf-5ed2-4980-804b-f6169a7dc7c9)
