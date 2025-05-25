@@ -7,7 +7,7 @@ Nariai:
 * Liutauras Jasevičius
 * Dainius Petraitis
 # Techninė užduotis
-
+Žaidimas sukurtas naudojantis „Unity“ žaidimų kurimo varikliu. Suprogramuotas su C# kalba. 
 # Testavimas
 
 # Naudotojo dokumentacija
