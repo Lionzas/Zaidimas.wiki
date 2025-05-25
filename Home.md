@@ -42,6 +42,7 @@ Pataisius laiko mašiną, ja bus galima pasinaudoti pereiti į praeities lygį.
  
 ### Durys
 Kai kurios durys lygyje bus užrakintos. Joms atrakinti reikės rakto arba spynų atrakiklio. Tam tikras duris atrakinti galima tik su konkrečiu daiktu.
+
 ![key](https://github.com/user-attachments/assets/d56d107c-bf83-4003-8b58-fe92cc6fa763)
 ![lockpick](https://github.com/user-attachments/assets/b180c85f-41a8-479d-82f5-d77434266554)
 ![wrongitem](https://github.com/user-attachments/assets/c1839a0d-9809-4c34-af6f-511ea919027d)
