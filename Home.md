@@ -1,3 +1,7 @@
+Žaidimas NoReturn
+Komanda: DasAnanas
+Nariai: Rokas Šimkūnas, Ieva Gaspariūnaitė, Liutauras Jasevičius, Dainius Petraitis
+
 # Naudotojo dokumentacija
 Pasileidus žaidimo vykdomąjį failą bus matomas pagrindinis meniu. Jame matomi trys mygtukai: Play, Options ir Quit. Mygtukas Play paleis patį žaidimą, Options atidarys nustatymų langą, kuriame bus galima keisti garsą. Quit uždarys žaidimą.
 ![Screenshot 2025-05-25 100134](https://github.com/user-attachments/assets/48924398-df1d-42c5-9c38-0d6e3ca34673)
