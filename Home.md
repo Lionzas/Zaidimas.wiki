@@ -9,7 +9,12 @@ Nariai:
 # Techninė užduotis
 Žaidimas sukurtas naudojantis „Unity“ žaidimų kurimo varikliu. Suprogramuotas naudojant C# kalbą. Projekto organizavimui naudota „Jira“. Komandos komunikacija vyko per „Discord“ rašinėjimosi platforma.
 
-Užduoties tikslas sukurti pilną 2D žaidimą, kuriame žaidėjas turi tikslą išgelbėti pasaulį.
+Užduoties tikslas sukurti pilną 2D žaidimą, kuriame žaidėjas turi tikslą išgelbėti pasaulį, gali paimti reikiamus daiktus ir naudoti juos įvairiose situacijose. Pagrindiniai dalykai, padaryti žaidime:
+- Inventoriaus sistema
+- Daiktų sąveika su žaidėju ir kitais objektais, žaidėjui turint daiktą
+- Žaidėjo ir priešų puolimo logika
+- Sukurtas lygių, priešų ir daiktų dizainas
+- Sukurta muzika, įdėti garso efektai
 
 # Testavimas
 
