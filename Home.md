@@ -21,7 +21,7 @@ Bazės viduje yra ginklai (peilis ir ietis), būdas pasigydyti ir laiko mašina,
 
 
 ### Laiko mašinos pataisymas
-Pataisyti laiko mašinai reikia trijų daiktų: degalų kanistras, vamzdžio ir krumpliaračio
+Pataisyti laiko mašinai reikia trijų daiktų: degalų kanistro, vamzdžio ir krumpliaračio
 
 Kanistaras randamas degalinėje:
 ![gasstation](https://github.com/user-attachments/assets/4ebae382-8e38-416e-9963-d1e29561dede)
@@ -46,3 +46,10 @@ Kai kurios durys lygyje bus užrakintos. Joms atrakinti reikės rakto arba spyn�
 ![key](https://github.com/user-attachments/assets/d56d107c-bf83-4003-8b58-fe92cc6fa763)
 ![lockpick](https://github.com/user-attachments/assets/b180c85f-41a8-479d-82f5-d77434266554)
 ![wrongitem](https://github.com/user-attachments/assets/c1839a0d-9809-4c34-af6f-511ea919027d)
+
+### Priešai
+Ateities lygyje yra dviejų tipų priešai: šunys ir robotai.
+![dog](https://github.com/user-attachments/assets/7ec234f8-46e8-4f2e-af2a-c5dff1fbbbda)
+![robot](https://github.com/user-attachments/assets/56f70895-be33-4c45-a169-2ba216a1a930)
+
+Kautis su priešais galima naudoti ir peilį, ir ietį. 
