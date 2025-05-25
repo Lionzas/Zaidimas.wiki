@@ -8,7 +8,8 @@ Nariai:
 * Dainius Petraitis
 # Techninė užduotis
 Žaidimas sukurtas naudojantis „Unity“ žaidimų kurimo varikliu. Suprogramuotas naudojant C# kalbą. Projekto organizavimui naudota „Jira“. Komandos komunikacija vyko per „Discord“ rašinėjimosi platforma.
-Užduoties tikslas sukurti pilną 2D žaidimą.
+
+Užduoties tikslas sukurti pilną 2D žaidimą, kuriame žaidėjas turi tikslą išgelbėti pasaulį.
 
 # Testavimas
 
