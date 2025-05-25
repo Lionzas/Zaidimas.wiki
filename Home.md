@@ -21,6 +21,29 @@ Pagrindinio ir ESC lango testavimas
 
 ![esc](https://github.com/user-attachments/assets/afce5c54-a528-4a54-b263-a0940d34d5c1)
 
+Sąveikos su interaktyviais daiktais testavimas
+<html>
+<body>
+<!--StartFragment-->
+NR | Veiksmas | Hipotezė | Rezultatas
+-- | -- | -- | --
+1 | Prieinama prie interaktyvaus daikto | Bus parodomas tekstas, nusakantis, kokia yra galima sąveika su daiktu. | Hipotezė pasitvirtino
+2 | Esant prie stalo ateities bazėje, paspaudžiamas F klavišas | Žaidėjui bus pridedama būklės taškų, kuriuos indikuoja būklės juosta. | Hipotezė pasitvirtino
+3 | Bandoma atidaryti arba uždaryti atrakintas duris | Uždarytos durys atsidarys, atidarytos – užsidarys. | Hipotezė pasitvirtino
+4 | Bandoma atrakinti duris, neturint parinkto tinkamo rakto | Durys neatsidarys ir neatsirakins. Bus parodomas pranešimas, kad žaidėjas nėra pasirinkęs tinkamo rakto. | Hipotezė pasitvirtino
+5 | Bandoma atrakinti duris, turint parinktą tinkamą raktą | Durys atsirakins ir bus	parodomas pranešimas, kad durys buvo atrakintos. | Hipotezė pasitvirtino
+6 | Bandoma taisyti laiko mašiną neturint pasirinkto taisymui skirto daikto | Laiko mašina nepasikeis ir bus parodomas pranešimas, kad žaidėjas nėra pasirinkęs taisymui skirto daikto. | Hipotezė pasitvirtino
+7 | Bandoma taisyti laiko	mašiną, turint parinktus vamzdžius | Laiko mašinoje atsiras	papildomi vamzdžiai. Pasikeis portalo išvaizda. | Hipotezė pasitvirtino
+8 | Bandoma taisyti laiko mašiną, turint parinktus krumpliaračius | Pasikeis portalo išvaizda. | Hipotezė pasitvirtino
+8 | Bandoma taisyti laiko mašiną, turint parinktą kuro bakelį | Jei laiko mašinoje yra pridėti vamzdžiai, jie pradės judėti. Pasikeis portalo 	išvaizda. | Hipotezė pasitvirtino
+10 | Laiko mašina pilnai pataisyta | Pasikeis tekstas, nurodantis, kokia yra galima sąveika su laiko mašina. Sąveikaujant su mašina bus pakeičiamas lygis. | Hipotezė pasitvirtino
+11 | Bandoma skaityti laiškelį praeities lygyje | Ekrane bus parodomas tekstas, kuriame galima matyti laiškelio turinį. Po kurio laiko tekstas pradings. Laiškelį bus galima skaityti pakartotinai. | Hipotezė pasitvirtino
+12 | Bandoma pastatyti	anti-apokaliptinį prietaisą jam skirtoje vietoje | Prietaisas bus pastatomas ant žemės ir matysis jo išsiskleidimas. | Hipotezė pasitvirtino
+
+<!--EndFragment-->
+</body>
+</html>
+
 Inventoriaus testavimas
 
 ![inv](https://github.com/user-attachments/assets/2e817415-91b0-45ce-a9fa-d4259d4586fd)
