@@ -8,14 +8,7 @@ Nariai:
 * Dainius Petraitis
 # Techninė užduotis
 Žaidimas sukurtas naudojantis „Unity“ žaidimų kurimo varikliu. Suprogramuotas naudojant C# kalbą. 
-Užduoties tikslas sukurti pilną 2D žaidimą, kuriame yra:
-- Inventoriaus sistema
-- Veikėjo puolimo logika
-- Puolantys priešai
-- Sąveika su daiktais
-- Sukurtas lygių, veikėjų, priešų ir daiktų dizainas
-- Sukurta muzika
-- Įdėti garso efektai
+Užduoties tikslas sukurti pilną 2D žaidimą.
 
 # Testavimas
 
