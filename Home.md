@@ -8,7 +8,7 @@ Paleistas žaidimas prasidės ateities lygyje, kur matosi prie bazės esantis at
 ![Screenshot 2025-05-25 102534](https://github.com/user-attachments/assets/eab88b5c-ff3c-40d6-a0b1-da2468e0b5d4)
 
 ## Bazė
-Bazės viduje yra ginklai (peilis ir ietis), būdas pasigydyti ir laiko mašina, kurią reikia pataisyti yra bazėje.
+Bazės viduje yra ginklai (peilis ir ietis), būdas pasigydyti ir laiko mašina, kurią reikia pataisyti.
 ![Screenshot 2025-05-25 103947](https://github.com/user-attachments/assets/f7715d3a-bf8c-4c2b-8b2c-429ebc313fba)
 
 ![Screenshot 2025-05-25 104039](https://github.com/user-attachments/assets/7d87e2fc-ddde-478e-b118-6abc46152089)
@@ -21,13 +21,14 @@ Bazės viduje yra ginklai (peilis ir ietis), būdas pasigydyti ir laiko mašina,
 Pataisyti laiko mašinai reikia trijų daiktų: degalų kanistras, vamzdžio ir krumpliaračio
 
 Degalai randami degalinėje:
-![fuelcansiter](https://github.com/user-attachments/assets/1b40a0b9-c9c1-48c1-a4ef-53d8c613b080)
-
 ![gasstation](https://github.com/user-attachments/assets/4ebae382-8e38-416e-9963-d1e29561dede)
+![fuelcansiter](https://github.com/user-attachments/assets/1b40a0b9-c9c1-48c1-a4ef-53d8c613b080)
 
 Vamzdis ir krumpliaratis randami parduotuvės viduje:
 ![mallo](https://github.com/user-attachments/assets/7db7dda3-4840-465a-80b6-52d51b638175)
+
 ![pipes](https://github.com/user-attachments/assets/88def192-89d4-48c7-8d49-770086e69b78)
+
 ![cog](https://github.com/user-attachments/assets/8c7a05b2-52ae-42a6-a9ea-09819cb01464)
 
 
