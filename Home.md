@@ -2,10 +2,10 @@
 
 # Komanda DasAnanas
 Nariai: 
-* Rokas Šimkūnas 
-* Ieva Gaspariūnaitė - Dizainerė, testuotoja
-* Liutauras Jasevičius
-* Dainius Petraitis
+* Rokas Šimkūnas - daiktų ir priešų dizaineris, programuotojas
+* Ieva Gaspariūnaitė - lygių ir veikėjų dizainerė, testuotoja
+* Liutauras Jasevičius - garso dizaineris, programuotojas
+* Dainius Petraitis - programuotojas
 # Techninė užduotis
 Žaidimas sukurtas naudojantis „Unity“ žaidimų kurimo varikliu. Suprogramuotas naudojant C# kalbą. Projekto organizavimui naudota „Jira“. Komandos komunikacija vyko per „Discord“ rašinėjimosi platforma.
 
