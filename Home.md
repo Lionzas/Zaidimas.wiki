@@ -1,7 +1,11 @@
 ### **Žaidimas NoReturn**
 
 # Komanda DasAnanas
-Nariai: Rokas Šimkūnas, Ieva Gaspariūnaitė, Liutauras Jasevičius, Dainius Petraitis
+Nariai: 
+* Rokas Šimkūnas 
+* Ieva Gaspariūnaitė - Dizainerė, testuotoja
+* Liutauras Jasevičius
+* Dainius Petraitis
 # Techninė užduotis
 
 # Testavimas
