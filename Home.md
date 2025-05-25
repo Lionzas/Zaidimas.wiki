@@ -3,11 +3,12 @@ Pasileidus žaidimo vykdomąjį failą bus matomas pagrindinis meniu. Jame matom
 
 ![Screenshot 2025-05-25 100134](https://github.com/user-attachments/assets/48924398-df1d-42c5-9c38-0d6e3ca34673)
 
+## Ateitis
 Paleistas žaidimas prasidės ateities lygyje, kur matosi prie bazės esantis ateities veikėjas. Veikėją žaidėjas gali valdyti su WASD klavišais. Su durimis ir daiktais saveikaujama spaudžiant F klavišą. Žaidėjas taip pat turi gyvybių rodiklį ir inventorių, matomą po gyvybėmis. Per inventoriaus langelius galima eiti klavišais 1-9. Žaidėjo pasirinktas langelis bus pageltonavęs. Jei pasirinktame langelyje yra ginklas, juo galima pulti spaudžiant E klavišą.
 
 ![Screenshot 2025-05-25 102534](https://github.com/user-attachments/assets/eab88b5c-ff3c-40d6-a0b1-da2468e0b5d4)
 
-## Bazė
+### Bazė
 Bazės viduje yra ginklai (peilis ir ietis), būdas pasigydyti ir laiko mašina, kurią reikia pataisyti.
 ![Screenshot 2025-05-25 103947](https://github.com/user-attachments/assets/f7715d3a-bf8c-4c2b-8b2c-429ebc313fba)
 
@@ -17,7 +18,7 @@ Bazės viduje yra ginklai (peilis ir ietis), būdas pasigydyti ir laiko mašina,
 
 ![pickupspear](https://github.com/user-attachments/assets/36886436-32ca-4467-9682-79942188604b)
 
-## Laiko mašinos pataisymas
+### Laiko mašinos pataisymas
 Pataisyti laiko mašinai reikia trijų daiktų: degalų kanistras, vamzdžio ir krumpliaračio
 
 Kanistaras randamas degalinėje:
@@ -33,6 +34,8 @@ Vamzdis ir krumpliaratis randami parduotuvės viduje:
 ![cog](https://github.com/user-attachments/assets/8c7a05b2-52ae-42a6-a9ea-09819cb01464)
 
 
-
+Pataisius laiko mašiną, ja bus galima pasinaudoti pereiti į praeities lygį.
+![fixed machine](https://github.com/user-attachments/assets/347507c7-dde3-4b00-a686-266a86df7a5a)
 
  
+### Kai kurios durys lygyje bus užrakintos. Joms atrakinti reikės rakto arba spynų atrakiklio. Tam tikras duris atrakinti galima tik su konkrečiu daiktu.
