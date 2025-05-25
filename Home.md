@@ -18,9 +18,11 @@ Užduoties tikslas sukurti pilną 2D žaidimą, kuriame žaidėjas turi tikslą 
 
 # Testavimas
 Inventoriaus testavimas
+
 ![inv](https://github.com/user-attachments/assets/2e817415-91b0-45ce-a9fa-d4259d4586fd)
 
 Priešų testavimas
+
 ![prieš](https://github.com/user-attachments/assets/89f5c35d-b9c5-420c-96d7-c9a850e7405a)
 
 # Naudotojo dokumentacija
