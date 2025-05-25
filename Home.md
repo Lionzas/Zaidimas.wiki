@@ -3,6 +3,9 @@
 Komanda: DasAnanas
 
 Nariai: Rokas Šimkūnas, Ieva Gaspariūnaitė, Liutauras Jasevičius, Dainius Petraitis
+# Techninė užduotis
+
+# Testavimas
 
 # Naudotojo dokumentacija
 Pasileidus žaidimo vykdomąjį failą bus matomas pagrindinis meniu. Jame matomi trys mygtukai: Play, Options ir Quit. Mygtukas Play paleis patį žaidimą, Options atidarys nustatymų langą, kuriame bus galima keisti garsą. Quit uždarys žaidimą.
