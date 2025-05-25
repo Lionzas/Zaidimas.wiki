@@ -17,6 +17,10 @@ Užduoties tikslas sukurti pilną 2D žaidimą, kuriame žaidėjas turi tikslą 
 - Sukurta muzika, įdėti garso efektai
 
 # Testavimas
+Pagrindinio ir ESC lango testavimas
+
+![esc](https://github.com/user-attachments/assets/afce5c54-a528-4a54-b263-a0940d34d5c1)
+
 Inventoriaus testavimas
 
 ![inv](https://github.com/user-attachments/assets/2e817415-91b0-45ce-a9fa-d4259d4586fd)
