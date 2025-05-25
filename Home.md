@@ -20,8 +20,9 @@ Bazės viduje yra ginklai (peilis ir ietis), būdas pasigydyti ir laiko mašina,
 ## Laiko mašinos pataisymas
 Pataisyti laiko mašinai reikia trijų daiktų: degalų kanistras, vamzdžio ir krumpliaračio
 
-Degalai randami degalinėje:
+Kanistaras randamas degalinėje:
 ![gasstation](https://github.com/user-attachments/assets/4ebae382-8e38-416e-9963-d1e29561dede)
+
 ![fuelcansiter](https://github.com/user-attachments/assets/1b40a0b9-c9c1-48c1-a4ef-53d8c613b080)
 
 Vamzdis ir krumpliaratis randami parduotuvės viduje:
