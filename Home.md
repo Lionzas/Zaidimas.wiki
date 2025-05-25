@@ -33,6 +33,11 @@ Priešų testavimas
 
 ![prieš](https://github.com/user-attachments/assets/89f5c35d-b9c5-420c-96d7-c9a850e7405a)
 
+Kiti testai
+
+![ssss](https://github.com/user-attachments/assets/5efaa430-f564-463e-9aa9-187268e536d5)
+
+
 # Naudotojo dokumentacija
 Pasileidus žaidimo vykdomąjį failą bus matomas pagrindinis meniu. Jame matomi trys mygtukai: Play, Options ir Quit. Mygtukas Play paleis patį žaidimą, Options atidarys nustatymų langą, kuriame bus galima keisti garsą. Quit uždarys žaidimą.
 ![Screenshot 2025-05-25 100134](https://github.com/user-attachments/assets/48924398-df1d-42c5-9c38-0d6e3ca34673)
